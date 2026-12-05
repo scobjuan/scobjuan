@@ -1,7 +1,7 @@
 <h1 align="center">Juan A. Escobar</h1>
 
 <p align="center">
-  <strong>Desarrollador Front End</strong> · Vue 3 y TypeScript · Linux y DevOps
+  <strong>Desarrollador de Software</strong> · Vue 3 y TypeScript · Linux y DevOps
 </p>
 
 <p align="center">
