@@ -9,7 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juan-escobar-1a8498229"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="28" height="28" /></a>
+  <a href="https://juescobare.com"><strong>juescobare.com</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://juescobare.com"><img src="assets/icons/website.svg" alt="Sitio web" title="juescobare.com" width="28" height="28" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/juescobare/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="28" height="28" /></a>
   &nbsp;&nbsp;
   <a href="mailto:scobjuan@gmail.com"><img src="assets/icons/gmail.svg" alt="Correo" title="Correo" width="28" height="28" /></a>
   &nbsp;&nbsp;
@@ -47,7 +53,7 @@ explorado con una configuración de Neovim y un prototipo de editor.
 | [ticketboost](https://github.com/scobjuan/ticketboost) | Plugin de GLPI con atajos de teclado para gestionar tickets más rápido (PHP, GLPI 11 y 12). |
 | [vue-warden](https://github.com/scobjuan/vue-warden) | Control de acceso declarativo para Vue 3, dirigido por el backend. Sin dependencias y menos de 4 KB gzip. |
 | [a-code-editor](https://github.com/scobjuan/a-code-editor) | Prototipo de editor de código que busca llevar la edición modal de Vim a una interfaz gráfica, sobre Monaco y monaco-vim. Proyecto inicial, sin terminar. |
-| [portfolio](https://github.com/scobjuan/portfolio) | Portafolio personal en Vue 3 con build estático prerenderizado y pruebas con Vitest y Playwright. |
+| [portfolio](https://github.com/scobjuan/portfolio) | Mi portafolio, en línea en [juescobare.com](https://juescobare.com). Vue 3 prerenderizado, desplegado en Cloudflare Workers con GitHub Actions y probado con Vitest y Playwright. |
 | [lithium-nvim](https://github.com/scobjuan/lithium-nvim) | Mi configuración de Neovim en Lua. |
 | [world-word](https://github.com/scobjuan/world-word) | Juego de adivinar palabras con Vue, TypeScript, Pinia y Tailwind CSS. |
 | [server-ansible](https://github.com/scobjuan/server-ansible) | Instrucciones con Ansible para la instalación de servidores. |
@@ -56,7 +62,9 @@ explorado con una configuración de Neovim y un prototipo de editor.
 
 ## Contacto
 
-<a href="https://www.linkedin.com/in/juan-escobar-1a8498229"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16" /> LinkedIn</a>
+<a href="https://juescobare.com"><img src="assets/icons/website.svg" alt="" width="16" height="16" /> juescobare.com</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/juescobare/"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16" /> LinkedIn</a>
 &nbsp;·&nbsp;
 <a href="mailto:scobjuan@gmail.com"><img src="assets/icons/gmail.svg" alt="" width="16" height="16" /> scobjuan@gmail.com</a>
 
